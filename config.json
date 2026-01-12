@@ -1,0 +1,24 @@
+{
+    "model":{
+        "d_model": 512,             
+        "head_dim": 64,
+        "num_head": 8,
+        "num_transformer_blocks": 12,
+        "dropout": 0.1,
+        "max_token_value": 100256,
+        "context_length": 32        
+    },
+    "training":{
+        "batch_size": 64,
+        "context_length": 32,     
+        "max_iters": 2000,
+        "learning_rate": 0.001,
+        "eval_interval": 20,
+        "eval_iters": 5,
+        "epoch": 50,
+        "dataset": "斗破苍穹.txt"
+    },
+    "others":{
+        "TORCH_SEED": 1337
+    }
+}
